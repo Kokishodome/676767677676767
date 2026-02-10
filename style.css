@@ -1,22 +1,47 @@
 * {
     margin: 0;
     padding: 0;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+html {
+    height: 100%;
 }
 
 body {
     background-color: rgb(23, 23, 23);
+    min-height: 100%;
+    padding-top: 50px;
 }
 
 h1 {
     text-align: center;
-    margin-top: 50px;
     font-family: "Alfa Slab One", serif;
     color: rgb(215, 215, 215);
     font-weight: normal;
 }
 
 h2 {
-    text-align: center  ;
+    text-align: center;
     font-family: "Lexend", sans-serif;
     color: rgb(215, 215, 215);
+}
+
+#catImg {
+    /* opacity: 0; */
+    margin: auto;
+    display: block;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    opacity: 0;
+}
+
+#audio {
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
 }
